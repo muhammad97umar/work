@@ -1,0 +1,19 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Italiana&display=swap'); */
+@import "tailwindcss";
+
+@theme {
+  --font-ital: "Italiana", sans-serif;
+}
+@theme {
+  --font-island:"Island Moments", cursive;
+}
+@theme {
+  --font-noto:"Noto Serif Georgian", serif;
+}
+@theme {
+  --font-note:"Noto Serif Georgian", serif;
+}
+@theme {
+  --font-kan:"Kantumruy Pro", sans-serif;
+}
+
